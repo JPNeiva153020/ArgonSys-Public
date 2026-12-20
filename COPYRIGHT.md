@@ -2,7 +2,7 @@
 
 **Status:** minuta técnica pendente de confirmação formal de titularidade e revisão jurídica brasileira.
 
-Copyright © [2026] [TITULAR CONFIRMADO — PENDENTE DE DEFINIÇÃO FORMAL].  
+Copyright © 2026 João Pedro Neiva - ArgonSys.  
 Todos os direitos reservados.
 
 ## 1. Reserva de Direitos
@@ -29,4 +29,4 @@ Bibliotecas de terceiros utilizadas na construção privada do produto permanece
 
 ## 5. Contato
 
-Para solicitações de licenciamento ou autorização de uso: `[CANAL DE CONTATO OFICIAL — PENDENTE DE DEFINIÇÃO]`.
+Para solicitações de licenciamento, autorização de uso ou contato de segurança, utilize o canal privado oficial do repositório (sem exposição de e-mail pessoal): [GitHub Security Advisories](https://github.com/JPNeiva153020/ArgonSys-Public/security/advisories).

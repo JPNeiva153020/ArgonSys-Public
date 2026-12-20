@@ -64,5 +64,5 @@ O **ArgonSys** é uma ferramenta desktop para Windows projetada para responder c
 ## Status do Projeto
 
 - **Versão atual do produto:** `1.3.0` (desenvolvimento privado)
-- **Licença geral:** **Todos os direitos reservados** (não é open source) — consulte [COPYRIGHT.md](COPYRIGHT.md).
-- **Contato:** `[CANAL DE CONTATO OFICIAL — PENDENTE DE DEFINIÇÃO]`
+- **Licença geral:** **Todos os direitos reservados** (`© 2026 João Pedro Neiva - ArgonSys`; não é open source) — consulte [COPYRIGHT.md](COPYRIGHT.md).
+- **Contato:** canal privado via [GitHub Security Advisories](https://github.com/JPNeiva153020/ArgonSys-Public/security/advisories) (sem exposição de e-mail pessoal).

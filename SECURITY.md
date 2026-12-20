@@ -6,10 +6,11 @@ Obrigado por ajudar a manter o **ArgonSys** seguro.
 
 **Não abra uma Issue pública** para relatar falhas de segurança, vulnerabilidades ou possíveis vazamentos.
 
-Utilize um dos canais privados abaixo:
+Utilize o canal privado recomendado:
 
-1. **Private Vulnerability Reporting** na aba **Security** deste repositório (quando habilitado pelo mantenedor).
-2. Contato privado oficial: `[CANAL DE SEGURANÇA OFICIAL — PENDENTE DE DEFINIÇÃO]`.
+1. **Private Vulnerability Reporting** na aba **Security** deste repositório: [Reportar vulnerabilidade de forma privada](https://github.com/JPNeiva153020/ArgonSys-Public/security/advisories/new).
+
+*(Para evitar exposição de dados pessoais, não publicamos e-mail pessoal diretamente neste arquivo.)*
 
 ## O que Incluir no Relato
 

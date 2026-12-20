@@ -9,6 +9,8 @@
 
 ## O que é o ArgonSys?
 
+![Arquitetura conceitual do ArgonSys](media/argonsys-architecture.svg)
+
 O **ArgonSys** é uma ferramenta desktop para Windows projetada para responder com clareza a três perguntas do dia a dia:
 
 1. **O que está consumindo CPU, memória e disco agora?**

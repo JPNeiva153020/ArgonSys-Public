@@ -33,7 +33,7 @@ O **ArgonSys** é uma ferramenta desktop para Windows projetada para responder c
 ## Funcionalidades em Destaque
 
 - **Painel Desktop e Overlay Compacto:** visualização principal em abas, barra superior compacta, cartão flutuante e pílula lateral (*Edge Dock*) com indicador de métricas e recolhimento automático.
-- **Telemetria em Tempo Real:** uso de CPU, RAM física e *commit*, volumes locais, GPU (quando suportado pelo Windows), saúde da bateria e visão de processos agrupados ou em relação pai → filho.
+- **Telemetria em Tempo Real:** uso e frequência nominal da CPU, RAM física e *commit*, volumes locais, taxa de leitura/escrita de disco, tráfego de rede (download/upload), GPU (quando suportado pelo Windows), saúde da bateria nos cartões flutuantes e visão de processos agrupados ou em relação pai → filho.
 - **Auditoria de Inicialização e Armazenamento:** inventário de programas de inicialização (incluindo estado real do Gerenciador de Tarefas e verificação offline de assinatura digital) e análise de espaço em disco.
 - **Benchmark Antes vs. Depois:** comparação estruturada entre capturas de referência em cenários semelhantes de uso.
 
@@ -63,6 +63,6 @@ O **ArgonSys** é uma ferramenta desktop para Windows projetada para responder c
 
 ## Status do Projeto
 
-- **Versão atual do produto:** `1.3.0` (desenvolvimento privado)
+- **Versão atual do produto:** `1.4.0` (desenvolvimento privado)
 - **Licença geral:** **Todos os direitos reservados** (`© 2026 João Pedro Neiva - ArgonSys`; não é open source) — consulte [COPYRIGHT.md](COPYRIGHT.md).
 - **Contato:** canal privado via [GitHub Security Advisories](https://github.com/JPNeiva153020/ArgonSys-Public/security/advisories) (sem exposição de e-mail pessoal).

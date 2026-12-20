@@ -1,0 +1,17 @@
+# Segredos e arquivos locais
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*secret*
+*token*
+*credentials*
+
+# Sistema e editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
